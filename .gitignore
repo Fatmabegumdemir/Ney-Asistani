@@ -1,0 +1,31 @@
+# Gizli / dağıtım bilgileri
+.env
+.env.*
+.vercel/
+*.idsig
+Vercel-Ozel.url
+
+# Ham kaynak videolar ve telifli kaynak PDF'leri (yerel veri üretimi için)
+*.mp4
+kaynak10.pdf
+kaynak11.pdf
+
+# Teslim / sürüm arşivleri ve rapor dosyaları
+Rapor-LaTeX/
+Ney-Asistani-Raporu.pdf
+Proje-Raporu.pdf
+Ney-Asistani-Overleaf.zip
+Ney-Asistani-Proje-Teslim.zip
+FatmabegumDemir*.zip
+NeyAsistani*.zip
+
+# Geçici derleme çıktıları
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+derle_cikti.log

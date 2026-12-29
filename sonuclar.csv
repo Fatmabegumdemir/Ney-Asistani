@@ -1,0 +1,7 @@
+﻿Test;Model;Doğru;Başarı %;Kesinlik %;Duyarlılık %;F1 %
+Sentetik;KNN;119/120;99.17;99.24;99.17;99.16
+Sentetik;SVM;119/120;99.17;99.24;99.17;99.16
+Sentetik;Random Forest;119/120;99.17;99.24;99.17;99.16
+Kız ney;KNN;7/7;100.0;100.0;100.0;100.0
+Kız ney;SVM;7/7;100.0;100.0;100.0;100.0
+Kız ney;Random Forest;7/7;100.0;100.0;100.0;100.0
